@@ -1,0 +1,19 @@
+# Ignore large binary and generated files
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.zip
+*.tar
+*.gz
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.DS_Store
+# Ignore node_modules if any
+node_modules/
+# Ignore generated Python caches
+__pycache__/
